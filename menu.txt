@@ -1,0 +1,10 @@
+Idli,60
+Dosa,80
+Vada,30
+Upma,45
+Payasam,70
+Pongal,80
+Filter Coffee,35
+Tea,30
+Buttermilk,20
+Coconut Water,25
